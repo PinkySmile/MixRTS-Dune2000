@@ -9,7 +9,7 @@
 			"storage": 1,
 			"id": 2,
 			"deplete": 1,
-			"value": { "base:credit": 100 },
+			"value": { "base:credits": 100 },
 			"must_be_surrounded": true
 		},
 		{
@@ -19,7 +19,7 @@
 			"storage": 1,
 			"id": 1,
 			"deplete": 0,
-			"value": { "base:credit": 100 }
+			"value": { "base:credits": 100 }
 		}
 	],
 	"skirts": {

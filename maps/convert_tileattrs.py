@@ -56,7 +56,7 @@ with open(name + "/metadata.json", "w") as fd:
 				"storage": 1,
 				"id": 2,
 				"deplete": 1,
-				"value": { "base:credit": 100 },
+				"value": { "base:credits": 100 },
 				"only_adjacent_collectible": [300, 301, 320, 321]
 			},
 			{
@@ -66,7 +66,7 @@ with open(name + "/metadata.json", "w") as fd:
 				"storage": 1,
 				"id": 1,
 				"deplete": 0,
-				"value": { "base:credit": 100 }
+				"value": { "base:credits": 100 }
 			}
 		],
 		"skirts": {
