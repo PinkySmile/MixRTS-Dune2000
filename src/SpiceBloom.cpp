@@ -107,6 +107,7 @@ void SpiceBloom::update()
 			for (size_t i = this->_explodeProjectiles[this->_bloomIndex]; i; i--) {
 				float angle = random_distrib(game->gameRandom, 0, 360) * M_PI / 180;
 				unsigned distance = random_distrib(game->gameRandom, 0, 96);
+				Vector2f pos = this->_position + this->_size / 2;
 				Vector2f vec = {
 					distance * std::cos(angle),
 					distance * std::sin(angle)
@@ -115,9 +116,9 @@ void SpiceBloom::update()
 				this->manager->spawnProjectile(
 					this,
 					this->_explodeProjectile,
-					this->_position + this->_size / 2,
+					pos,
 					nullptr,
-					this->_position + this->_size / 2 + vec
+					pos + vec
 				);
 			}
 			this->_bloomIndex = 0;
