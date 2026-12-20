@@ -9,6 +9,7 @@
 #include "Data/Player.hpp"
 #include "Data/Weapon.hpp"
 #include "Resources/Game.hpp"
+#include "Data/DetMath.hpp"
 
 #define _bloomTimer _gpTimerU[15]
 #define _bloomIndex _gpTimerU[14]
@@ -109,8 +110,8 @@ void SpiceBloom::update()
 				unsigned distance = random_distrib(game->gameRandom, 1, 96);
 				Vector2f pos = this->_position + this->_size / 2;
 				Vector2f vec = {
-					distance * std::cos(angle),
-					distance * std::sin(angle)
+					static_cast<float>(distance * Math::cos(angle)),
+					static_cast<float>(distance * Math::sin(angle))
 				};
 
 				this->manager->spawnProjectile(
