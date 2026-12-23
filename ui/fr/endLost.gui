@@ -9,7 +9,7 @@ Panel.Panel1 {
     }
 
     Button.Title {
-        Position = ((((&.w / 2) - w) / 2) + 10, (&.h - h) / 2);
+        Position = ((((&.w / 2) - w) / 2) - 5, (&.h - h) / 2);
         Size = (80, 21);
         TextSize = 13;
 
@@ -39,7 +39,37 @@ Panel.Panel1 {
     }
 
     Button.Continue {
-        Position = (((((&.w * 3) / 2) - w) / 2) - 10, (&.h - h) / 2);
+        Position = ((&.w - w) / 2, (&.h - h) / 2);
+        Size = (80, 21);
+        TextSize = 13;
+
+        Renderer {
+            BackgroundColor = #F5F5F5;
+            BackgroundColorDisabled = #E6E6E6;
+            BackgroundColorDown = #EBEBEB;
+            BackgroundColorHover = white;
+            BorderColor = #3C3C3C;
+            BorderColorDisabled = #7D7D7D;
+            BorderColorDown = black;
+            BorderColorFocused = #1E1EB4;
+            BorderColorHover = black;
+            Borders = (0, 0, 0, 0);
+            TextColor = #3C3C3C;
+            TextColorDisabled = #7D7D7D;
+            TextColorDown = black;
+            TextColorHover = black;
+            Texture = "../buttons/BUT8_UP.png" Smooth;
+            TextureDisabled = "../buttons/BUT8_UP.png" Smooth;
+            TextureDown = "../buttons/BUT8_DN.png" Smooth;
+            TextureDownFocused = "../buttons/BUT8_DN.png" Smooth;
+            TextureDownHover = "../buttons/BUT8_DN.png" Smooth;
+            TextureFocused = "../buttons/BUT8_UP.png" Smooth;
+            TextureHover = "../buttons/BUT8_UP.png" Smooth;
+        }
+    }
+
+    Button.Spectate {
+        Position = (((((&.w * 3) / 2) - w) / 2) + 5, (&.h - h) / 2);
         Size = (80, 21);
         TextSize = 13;
 
@@ -86,6 +116,17 @@ Panel.Panel1 {
 
         Renderer {
             Texture = "spec.png" NoSmooth;
+            TransparentTexture = false;
+        }
+    }
+
+    Picture.Picture3 {
+        IgnoreMouseEvents = true;
+        Position = (((Spectate.w - w) / 2) + Spectate.x, ((Spectate.h - h) / 2) + Spectate.y);
+        Size = (50, 13);
+
+        Renderer {
+            Texture = "continue.png" NoSmooth;
             TransparentTexture = false;
         }
     }
