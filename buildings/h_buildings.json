@@ -43,7 +43,7 @@
 		"queue": "building",
 		"armor": "cy",
 		"requirements": [false],
-		"cost": { "base:credits": -1 },
+		"cost": { "base:credits": 2000 },
 		"sight": 4,
 		"power": -20,
 		"show_after_build": 31,
