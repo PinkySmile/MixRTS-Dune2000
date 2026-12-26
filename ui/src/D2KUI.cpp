@@ -372,9 +372,14 @@ void D2KUI::_loadCameos()
 
 	for (const auto &entry : std::filesystem::directory_iterator(this->_base / "cameos")) {
 		const auto &entryPath = entry.path();
-		auto name = entryPath.filename().stem().string().substr(2);
+		std::string fullName = entryPath.filename().stem().string();
+		auto name = fullName.substr(2);
 
+		if (fullName.starts_with("u_"))
+			name += ".upgrade";
 		if (name.size() >= this->_prefix.size() && name[this->_prefix.size()] == '_') {
+			if (name.ends_with("cony") || name.ends_with("lfac") || name.ends_with("hfac") || name.ends_with("barr"))
+				this->_cameos[start + name] = tgui::Texture{entryPath.native(), {}, {}, true};
 			if (!name.starts_with(this->_prefix))
 				continue;
 			name = name.substr(this->_prefix.size() + 1);
