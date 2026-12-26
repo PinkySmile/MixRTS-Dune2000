@@ -386,6 +386,7 @@ void D2KUI::_loadCameos()
 		}
 		this->_cameos[start + name] = tgui::Texture{entryPath.native(), {}, {}, true};
 	}
+	this->_cameos[start + "conc"] = this->_cameos[start + "2con"];
 }
 
 void D2KUI::_setupQueues()
