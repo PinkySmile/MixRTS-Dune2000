@@ -303,7 +303,7 @@
 	],
 	"sabo_crawl_idle_7": [
 		{
-			"sprite": "units/sabo/art_110.png",
+			"sprite": "units/sabo/art_111.png",
 			"offset": { "x": 5, "y": 7 }
 		}
 	],

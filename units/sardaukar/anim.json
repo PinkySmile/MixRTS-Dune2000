@@ -437,50 +437,50 @@
 	],
 	"sardaukar_crawl_idle_0": [
 		{
-			"sprite": "units/sardaukar/art_96.png",
-			"offset": { "x": 4, "y": 4 }
+			"sprite": "units/sardaukar/art_104.png",
+			"offset": { "x": 3, "y": 6 }
 		}
 	],
 	"sardaukar_crawl_idle_1": [
 		{
-			"sprite": "units/sardaukar/art_97.png",
-			"offset": { "x": 7, "y": 2 }
+			"sprite": "units/sardaukar/art_105.png",
+			"offset": { "x": 6, "y": 6 }
 		}
 	],
 	"sardaukar_crawl_idle_2": [
 		{
-			"sprite": "units/sardaukar/art_98.png",
-			"offset": { "x": 7, "y": 3 }
+			"sprite": "units/sardaukar/art_106.png",
+			"offset": { "x": 3, "y": 9 }
 		}
 	],
 	"sardaukar_crawl_idle_3": [
 		{
-			"sprite": "units/sardaukar/art_99.png",
-			"offset": { "x": 5, "y": 4 }
+			"sprite": "units/sardaukar/art_107.png",
+			"offset": { "x": 4, "y": 8 }
 		}
 	],
 	"sardaukar_crawl_idle_4": [
 		{
-			"sprite": "units/sardaukar/art_100.png",
-			"offset": { "x": 1, "y": 2 }
+			"sprite": "units/sardaukar/art_108.png",
+			"offset": { "x": 1, "y": 7 }
 		}
 	],
 	"sardaukar_crawl_idle_5": [
 		{
-			"sprite": "units/sardaukar/art_101.png",
-			"offset": { "x": 2, "y": 4 }
+			"sprite": "units/sardaukar/art_109.png",
+			"offset": { "x": 3, "y": 10 }
 		}
 	],
 	"sardaukar_crawl_idle_6": [
 		{
-			"sprite": "units/sardaukar/art_102.png",
-			"offset": { "x": 2, "y": 1 }
+			"sprite": "units/sardaukar/art_110.png",
+			"offset": { "x": 2, "y": 7 }
 		}
 	],
 	"sardaukar_crawl_idle_7": [
 		{
-			"sprite": "units/sardaukar/art_103.png",
-			"offset": { "x": 3, "y": 2 }
+			"sprite": "units/sardaukar/art_111.png",
+			"offset": { "x": 2, "y": 7 }
 		}
 	],
 	"sardaukar_crawl_0": [

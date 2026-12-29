@@ -437,50 +437,50 @@
 	],
 	"grenadier_crawl_idle_0": [
 		{
-			"sprite": "units/grenadier/art_96.png",
-			"offset": { "x": 6, "y": 2 }
+			"sprite": "units/grenadier/art_104.png",
+			"offset": { "x": 5, "y": 2 }
 		}
 	],
 	"grenadier_crawl_idle_1": [
 		{
-			"sprite": "units/grenadier/art_97.png",
-			"offset": { "x": 6, "y": 2 }
+			"sprite": "units/grenadier/art_105.png",
+			"offset": { "x": 6, "y": 5 }
 		}
 	],
 	"grenadier_crawl_idle_2": [
 		{
-			"sprite": "units/grenadier/art_98.png",
-			"offset": { "x": 8, "y": 3 }
+			"sprite": "units/grenadier/art_106.png",
+			"offset": { "x": 3, "y": 6 }
 		}
 	],
 	"grenadier_crawl_idle_3": [
 		{
-			"sprite": "units/grenadier/art_99.png",
-			"offset": { "x": 6, "y": 4 }
+			"sprite": "units/grenadier/art_107.png",
+			"offset": { "x": 6, "y": 8 }
 		}
 	],
 	"grenadier_crawl_idle_4": [
 		{
-			"sprite": "units/grenadier/art_100.png",
-			"offset": { "x": 6, "y": 1 }
+			"sprite": "units/grenadier/art_108.png",
+			"offset": { "x": 4, "y": 8 }
 		}
 	],
 	"grenadier_crawl_idle_5": [
 		{
-			"sprite": "units/grenadier/art_101.png",
-			"offset": { "x": 6, "y": 3 }
+			"sprite": "units/grenadier/art_109.png",
+			"offset": { "x": 6, "y": 9 }
 		}
 	],
 	"grenadier_crawl_idle_6": [
 		{
-			"sprite": "units/grenadier/art_102.png",
-			"offset": { "x": 5, "y": 1 }
+			"sprite": "units/grenadier/art_110.png",
+			"offset": { "x": 3, "y": 4 }
 		}
 	],
 	"grenadier_crawl_idle_7": [
 		{
-			"sprite": "units/grenadier/art_103.png",
-			"offset": { "x": 4, "y": 2 }
+			"sprite": "units/grenadier/art_111.png",
+			"offset": { "x": 0, "y": 5 }
 		}
 	],
 	"grenadier_crawl_0": [

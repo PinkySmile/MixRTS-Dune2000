@@ -437,50 +437,50 @@
 	],
 	"trooper_crawl_idle_0": [
 		{
-			"sprite": "units/trooper/art_96.png",
-			"offset": { "x": 4, "y": 2 }
+			"sprite": "units/trooper/art_104.png",
+			"offset": { "x": 4, "y": 6 }
 		}
 	],
 	"trooper_crawl_idle_1": [
 		{
-			"sprite": "units/trooper/art_97.png",
-			"offset": { "x": 7, "y": 2 }
+			"sprite": "units/trooper/art_105.png",
+			"offset": { "x": 6, "y": 5 }
 		}
 	],
 	"trooper_crawl_idle_2": [
 		{
-			"sprite": "units/trooper/art_98.png",
-			"offset": { "x": 8, "y": 4 }
+			"sprite": "units/trooper/art_106.png",
+			"offset": { "x": 5, "y": 8 }
 		}
 	],
 	"trooper_crawl_idle_3": [
 		{
-			"sprite": "units/trooper/art_99.png",
-			"offset": { "x": 5, "y": 4 }
+			"sprite": "units/trooper/art_107.png",
+			"offset": { "x": 4, "y": 9 }
 		}
 	],
 	"trooper_crawl_idle_4": [
 		{
-			"sprite": "units/trooper/art_100.png",
-			"offset": { "x": 3, "y": 1 }
+			"sprite": "units/trooper/art_108.png",
+			"offset": { "x": 5, "y": 8 }
 		}
 	],
 	"trooper_crawl_idle_5": [
 		{
-			"sprite": "units/trooper/art_101.png",
-			"offset": { "x": 4, "y": 2 }
+			"sprite": "units/trooper/art_109.png",
+			"offset": { "x": 4, "y": 8 }
 		}
 	],
 	"trooper_crawl_idle_6": [
 		{
-			"sprite": "units/trooper/art_102.png",
-			"offset": { "x": 7, "y": 2 }
+			"sprite": "units/trooper/art_110.png",
+			"offset": { "x": 4, "y": 6 }
 		}
 	],
 	"trooper_crawl_idle_7": [
 		{
-			"sprite": "units/trooper/art_103.png",
-			"offset": { "x": 6, "y": 1 }
+			"sprite": "units/trooper/art_111.png",
+			"offset": { "x": 4, "y": 8 }
 		}
 	],
 	"trooper_crawl_0": [

@@ -261,50 +261,50 @@
 	],
 	"engi_crawl_idle_0": [
 		{
-			"sprite": "units/engi/art_96.png",
+			"sprite": "units/engi/art_104.png",
 			"offset": { "x": 5, "y": 3 }
 		}
 	],
 	"engi_crawl_idle_1": [
 		{
-			"sprite": "units/engi/art_97.png",
-			"offset": { "x": 9, "y": 5 }
+			"sprite": "units/engi/art_105.png",
+			"offset": { "x": 7, "y": 8 }
 		}
 	],
 	"engi_crawl_idle_2": [
 		{
-			"sprite": "units/engi/art_98.png",
-			"offset": { "x": 6, "y": 5 }
+			"sprite": "units/engi/art_106.png",
+			"offset": { "x": 3, "y": 10 }
 		}
 	],
 	"engi_crawl_idle_3": [
 		{
-			"sprite": "units/engi/art_99.png",
-			"offset": { "x": 6, "y": 5 }
+			"sprite": "units/engi/art_107.png",
+			"offset": { "x": 5, "y": 12 }
 		}
 	],
 	"engi_crawl_idle_4": [
 		{
-			"sprite": "units/engi/art_100.png",
-			"offset": { "x": 4, "y": 4 }
+			"sprite": "units/engi/art_108.png",
+			"offset": { "x": 5, "y": 11 }
 		}
 	],
 	"engi_crawl_idle_5": [
 		{
-			"sprite": "units/engi/art_101.png",
-			"offset": { "x": 6, "y": 4 }
+			"sprite": "units/engi/art_109.png",
+			"offset": { "x": 5, "y": 11 }
 		}
 	],
 	"engi_crawl_idle_6": [
 		{
-			"sprite": "units/engi/art_102.png",
-			"offset": { "x": 5, "y": 5 }
+			"sprite": "units/engi/art_110.png",
+			"offset": { "x": 2, "y": 10 }
 		}
 	],
 	"engi_crawl_idle_7": [
 		{
-			"sprite": "units/engi/art_103.png",
-			"offset": { "x": 6, "y": 5 }
+			"sprite": "units/engi/art_111.png",
+			"offset": { "x": 3, "y": 9 }
 		}
 	],
 	"engi_crawl_0": [

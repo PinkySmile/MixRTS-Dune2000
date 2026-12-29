@@ -261,50 +261,50 @@
 	],
 	"thumper_crawl_idle_0": [
 		{
-			"sprite": "units/thumper/art_96.png",
+			"sprite": "units/thumper/art_104.png",
 			"offset": { "x": 5, "y": 3 }
 		}
 	],
 	"thumper_crawl_idle_1": [
 		{
-			"sprite": "units/thumper/art_97.png",
-			"offset": { "x": 9, "y": 5 }
+			"sprite": "units/thumper/art_105.png",
+			"offset": { "x": 7, "y": 8 }
 		}
 	],
 	"thumper_crawl_idle_2": [
 		{
-			"sprite": "units/thumper/art_98.png",
-			"offset": { "x": 6, "y": 5 }
+			"sprite": "units/thumper/art_106.png",
+			"offset": { "x": 3, "y": 10 }
 		}
 	],
 	"thumper_crawl_idle_3": [
 		{
-			"sprite": "units/thumper/art_99.png",
-			"offset": { "x": 6, "y": 5 }
+			"sprite": "units/thumper/art_107.png",
+			"offset": { "x": 5, "y": 12 }
 		}
 	],
 	"thumper_crawl_idle_4": [
 		{
-			"sprite": "units/thumper/art_100.png",
-			"offset": { "x": 4, "y": 4 }
+			"sprite": "units/thumper/art_108.png",
+			"offset": { "x": 5, "y": 11 }
 		}
 	],
 	"thumper_crawl_idle_5": [
 		{
-			"sprite": "units/thumper/art_101.png",
-			"offset": { "x": 6, "y": 4 }
+			"sprite": "units/thumper/art_109.png",
+			"offset": { "x": 5, "y": 11 }
 		}
 	],
 	"thumper_crawl_idle_6": [
 		{
-			"sprite": "units/thumper/art_102.png",
-			"offset": { "x": 5, "y": 5 }
+			"sprite": "units/thumper/art_110.png",
+			"offset": { "x": 2, "y": 10 }
 		}
 	],
 	"thumper_crawl_idle_7": [
 		{
-			"sprite": "units/thumper/art_103.png",
-			"offset": { "x": 6, "y": 5 }
+			"sprite": "units/thumper/art_111.png",
+			"offset": { "x": 3, "y": 9 }
 		}
 	],
 	"thumper_crawl_0": [
