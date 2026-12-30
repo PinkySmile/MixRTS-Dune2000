@@ -83,6 +83,7 @@ private:
 	std::array<tgui::Picture::Ptr, 8> _creditDigits;
 	std::array<char, 8> _creditOldDigits{11, 11, 11, 11, 11, 11, 11, 11};
 	std::array<tgui::Texture, 11> _creditRawDigits;
+	std::array<sf::Texture, 10> _creditSmallDigits;
 
 	Sound _soundMoveBlocked;
 	Sound _soundMove;

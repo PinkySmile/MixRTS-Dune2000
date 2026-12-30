@@ -345,6 +345,18 @@ void D2KUI::_loadExtraAssets()
 	this->_creditRawDigits[8] = tgui::Texture{(this->_base / "ui/numbers/credit_8.png").native()};
 	this->_creditRawDigits[9] = tgui::Texture{(this->_base / "ui/numbers/credit_9.png").native()};
 	this->_creditRawDigits[10]= tgui::Texture{(this->_base / "ui/numbers/credit_empty.png").native()};
+
+	assert_exp(this->_creditSmallDigits[0].loadFromFile(this->_base / "ui/numbers/small_number_0.png"));
+	assert_exp(this->_creditSmallDigits[1].loadFromFile(this->_base / "ui/numbers/small_number_1.png"));
+	assert_exp(this->_creditSmallDigits[2].loadFromFile(this->_base / "ui/numbers/small_number_2.png"));
+	assert_exp(this->_creditSmallDigits[3].loadFromFile(this->_base / "ui/numbers/small_number_3.png"));
+	assert_exp(this->_creditSmallDigits[4].loadFromFile(this->_base / "ui/numbers/small_number_4.png"));
+	assert_exp(this->_creditSmallDigits[5].loadFromFile(this->_base / "ui/numbers/small_number_5.png"));
+	assert_exp(this->_creditSmallDigits[6].loadFromFile(this->_base / "ui/numbers/small_number_6.png"));
+	assert_exp(this->_creditSmallDigits[7].loadFromFile(this->_base / "ui/numbers/small_number_7.png"));
+	assert_exp(this->_creditSmallDigits[8].loadFromFile(this->_base / "ui/numbers/small_number_8.png"));
+	assert_exp(this->_creditSmallDigits[9].loadFromFile(this->_base / "ui/numbers/small_number_9.png"));
+
 	for (size_t i = 0; i < this->_selectCorners.size(); i++)
 		assert_exp(this->_selectCorners[i].loadFromFile(this->_base / ("cursor/select_" + std::to_string(i) + ".png")));
 
@@ -932,8 +944,18 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 	top.y += 4;
 
 	auto percent = object.getStorageDisplay();
+	auto it = this->state->objectToControl.find(&object);
 
-	if (isMyTeam && percent) {
+	if (!isMyTeam)
+		return;
+
+	if (it != this->state->objectToControl.end()) {
+		sf::Sprite s{this->_creditSmallDigits[it->second]};
+
+		s.setPosition(top + Vector2i{2, size.y - 5 - 5});
+		game->screen->draw(s);
+	}
+	if (percent) {
 		sf::Vector2f pos = {top.x + 2.f, top.y + size.y - 5.f};
 		unsigned count = 7;
 
@@ -950,13 +972,13 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 			pos.x += 3;
 		}
 	}
-	if (isMyTeam && object.isPrimary()) {
+	if (object.isPrimary()) {
 		sf::Sprite s{this->_primary};
 
 		s.setPosition(top + Vector2i{2, size.y - 5 - 5});
 		game->screen->draw(s);
 	}
-	if (isMyTeam && object.getMaxEnergy() != 0) {
+	if (object.getMaxEnergy() != 0) {
 		sf::Vector2f pos = {top.x + 1.f, top.y + 2.f};
 		unsigned max = object.getMaxEnergy();
 		unsigned current = object.getEnergy();
