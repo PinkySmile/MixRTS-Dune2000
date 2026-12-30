@@ -88,6 +88,7 @@ private:
 	Sound _soundMoveBlocked;
 	Sound _soundMove;
 	sf::Texture _primary;
+	sf::Texture _pickup;
 
 	PlayerQueue *_starportQ = nullptr;
 	PlayerQueue *_buildingQ = nullptr;

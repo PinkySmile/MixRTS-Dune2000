@@ -365,6 +365,7 @@ void D2KUI::_loadExtraAssets()
 	this->_soundMoveBlocked.load(this->_base / "sounds/ENDLIST1.ogg", false);
 
 	assert_exp(this->_primary.loadFromFile(this->_base / "ui/common/primary.png"));
+	assert_exp(this->_pickup.loadFromFile(this->_base / "ui/common/pickup.png"));
 }
 
 void D2KUI::_loadCameos()
@@ -920,7 +921,6 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 	auto select = object.getSelectBox();
 	Vector2i size = select.size;
 	Vector2i top = select.position;
-	sf::Sprite sprite{this->_selectCorners[0]};
 	sf::RectangleShape rect;
 	bool isMyTeam = this->manager->getPlayers()[this->manager->getControlledPlayer()].state.team == object.owner->state.team;
 
@@ -975,7 +975,13 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 	if (object.isPrimary()) {
 		sf::Sprite s{this->_primary};
 
-		s.setPosition(top + Vector2i{2, size.y - 5 - 5});
+		s.setPosition(Vector2f(top.x, top.y));
+		game->screen->draw(s);
+	}
+	if (object.isBeingPickedUp()) {
+		sf::Sprite s{this->_pickup};
+
+		s.setPosition(Vector2f(top.x, top.y));
 		game->screen->draw(s);
 	}
 	if (object.getMaxEnergy() != 0) {
