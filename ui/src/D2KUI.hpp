@@ -36,6 +36,7 @@ public:
 	void update() override;
 	void render() override;
 	void updateRender() override;
+	void onKeyPressed(sf::Keyboard::Key key, bool ctrl, bool shift, bool alt, bool meta) override;
 	void playEVA(EVASound sound, unsigned int expireIn, unsigned int priority, unsigned int cooldown, const std::string &args) override;
 
 protected:

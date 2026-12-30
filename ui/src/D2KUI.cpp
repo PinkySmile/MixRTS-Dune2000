@@ -849,6 +849,20 @@ void D2KUI::updateRender()
 		this->_closeStarportMenu();
 }
 
+void D2KUI::onKeyPressed(sf::Keyboard::Key key, bool ctrl, bool shift, bool alt, bool meta)
+{
+	if (key == sf::Keyboard::Key::Up && !ctrl && !shift && !alt && !meta) {
+		this->_buildQueue->scrolled(1, {0, 0}, false);
+		this->_unitsQueue->scrolled(1, {0, 0}, false);
+		return;
+	} else if (key == sf::Keyboard::Key::Down && !ctrl && !shift && !alt && !meta) {
+		this->_buildQueue->scrolled(-1, {0, 0}, false);
+		this->_unitsQueue->scrolled(-1, {0, 0}, false);
+		return;
+	}
+	UI::onKeyPressed(key, ctrl, shift, alt, meta);
+}
+
 void D2KUI::render()
 {
 	UI::render();
