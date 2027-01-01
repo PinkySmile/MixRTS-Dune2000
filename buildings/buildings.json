@@ -48,7 +48,9 @@
 		"tags": ["building"],
 		"hp": 2000,
 		"size": { "x": 32, "y": 32 },
-		"tiles": [[14]]
+		"tiles": [[14]],
+		"counts_for_game": false,
+		"counts_for_short_game": false
 	},
 	"wtra": {
 		"anims": [
