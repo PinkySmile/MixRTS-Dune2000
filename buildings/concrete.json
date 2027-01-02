@@ -8,7 +8,8 @@
 		"requires_placement": true,
 		"armor": "concrete",
 		"counts_for_game": false,
-		"counts_for_short_game": false
+		"counts_for_short_game": false,
+		"map_feature": "concrete"
 	},
 	"conc": {
 		"cameo": "cameos/b_3con.png",

@@ -98,5 +98,6 @@ with open(name + "/metadata.json", "w") as fd:
 				666, 667, 668,
 				686, 687, 688
 			]
-		}
+		},
+		"features": [ "concrete" ]
 	}, fd, indent='\t')
