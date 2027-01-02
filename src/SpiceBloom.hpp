@@ -30,7 +30,7 @@ public:
 
 	GameObject *copy() const override;
 	void update() override;
-	void render(int layer) override;
+	void render(sf::RenderTarget &canvas, int layer) override;
 	void damage(unsigned amount, DamageType type) override;
 };
 

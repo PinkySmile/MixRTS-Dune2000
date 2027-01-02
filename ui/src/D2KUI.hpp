@@ -34,13 +34,13 @@ public:
 	);
 	~D2KUI() noexcept override;
 	void update() override;
-	void render() override;
+	void render(sf::RenderTarget &canvas) override;
 	void updateRender() override;
 	void onKeyPressed(sf::Keyboard::Key key, bool ctrl, bool shift, bool alt, bool meta) override;
 	void playEVA(EVASound sound, unsigned int expireIn, unsigned int priority, unsigned int cooldown, const std::string &args) override;
 
 protected:
-	void _displaySelectedObjectUI(const GameObject &object) override;
+	void _displaySelectedObjectUI(sf::RenderTarget &canvas, const GameObject &object) override;
 
 private:
 	bool _inMainMenu = true;

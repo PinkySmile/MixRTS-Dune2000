@@ -518,8 +518,17 @@
 	],
 	"proj.sonic": [
 		{
-			"sprite": "weapons/effects/Image_3980.png",
-			"offset": { "x": -8, "y": -8 }
+			"sprite": "weapons/effects/sonic.png",
+			"offset": { "x": -8, "y": -8 },
+			"shader": {
+				"file": "weapons/effects/sonic.frag",
+				"uniforms": {
+					"u_backdrop": "screen.texture",
+					"u_resolution": "screen.size",
+					"u_lensCenter": "this.position",
+					"u_radius": 8
+				}
+			}
 		}
 	],
 	"proj.mortar": [

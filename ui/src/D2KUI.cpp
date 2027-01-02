@@ -863,9 +863,9 @@ void D2KUI::onKeyPressed(sf::Keyboard::Key key, bool ctrl, bool shift, bool alt,
 	UI::onKeyPressed(key, ctrl, shift, alt, meta);
 }
 
-void D2KUI::render()
+void D2KUI::render(sf::RenderTarget &canvas)
 {
-	UI::render();
+	UI::render(canvas);
 	if (this->_dragging) {
 		sf::VertexArray array{sf::PrimitiveType::LineStrip, 5};
 
@@ -884,7 +884,7 @@ void D2KUI::render()
 		array[2].color = sf::Color{0xC5, 0xB6, 0xA4};
 		array[3].color = sf::Color{0xC5, 0xB6, 0xA4};
 		array[4].color = sf::Color{0xC5, 0xB6, 0xA4};
-		game->screen->draw(array);
+		canvas.draw(array);
 	}
 }
 
@@ -930,7 +930,7 @@ void D2KUI::playEVA(EVASound sound, unsigned int expireIn, unsigned int priority
 	UI::playEVA(sound, expireIn, priority, cooldown, args);
 }
 
-void D2KUI::_displaySelectedObjectUI(const GameObject &object)
+void D2KUI::_displaySelectedObjectUI(sf::RenderTarget &canvas, const GameObject &object)
 {
 	auto select = object.getSelectBox();
 	Vector2i size = select.size;
@@ -944,7 +944,7 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 	rect.setOutlineThickness(1);
 	rect.setOutlineColor(sf::Color::Black);
 	rect.setFillColor(sf::Color{0, 0, 0, 128});
-	game->screen->draw(rect);
+	canvas.draw(rect);
 
 	rect.setSize({(size.x - 2.f) * object.animationState.health, 2});
 	if (object.animationState.health >= 0.5)
@@ -953,8 +953,8 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 		rect.setFillColor(sf::Color::Yellow);
 	else
 		rect.setFillColor(sf::Color::Red);
-	game->screen->draw(rect);
-	this->_displaySelectBox(top, size);
+	canvas.draw(rect);
+	this->_displaySelectBox(canvas, top, size);
 	top.y += 4;
 
 	auto percent = object.getStorageDisplay();
@@ -967,7 +967,7 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 		sf::Sprite s{this->_creditSmallDigits[it->second]};
 
 		s.setPosition(top + Vector2i{2, size.y - 5 - 5});
-		game->screen->draw(s);
+		canvas.draw(s);
 	}
 	if (percent) {
 		sf::Vector2f pos = {top.x + 2.f, top.y + size.y - 5.f};
@@ -982,7 +982,7 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 				rect.setFillColor(sf::Color{0, 255, 0, 255});
 			else
 				rect.setFillColor(sf::Color{0, 0, 0, 128});
-			game->screen->draw(rect);
+			canvas.draw(rect);
 			pos.x += 3;
 		}
 	}
@@ -990,13 +990,13 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 		sf::Sprite s{this->_primary};
 
 		s.setPosition(Vector2f(top.x, top.y));
-		game->screen->draw(s);
+		canvas.draw(s);
 	}
 	if (object.isBeingPickedUp()) {
 		sf::Sprite s{this->_pickup};
 
 		s.setPosition(Vector2f(top.x, top.y));
-		game->screen->draw(s);
+		canvas.draw(s);
 	}
 	if (object.getMaxEnergy() != 0) {
 		sf::Vector2f pos = {top.x + 1.f, top.y + 2.f};
@@ -1010,7 +1010,7 @@ void D2KUI::_displaySelectedObjectUI(const GameObject &object)
 				rect.setFillColor(sf::Color{0, 255, 0, 255});
 			else
 				rect.setFillColor(sf::Color{0, 0, 0, 128});
-			game->screen->draw(rect);
+			canvas.draw(rect);
 			pos.y += 3;
 		}
 	}

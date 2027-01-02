@@ -135,12 +135,12 @@ void SpiceBloom::update()
 		anim.update();
 }
 
-void SpiceBloom::render(int layer)
+void SpiceBloom::render(sf::RenderTarget &canvas, int layer)
 {
 	auto &anim = this->_anims.front()[this->_bloomIndex];
 
 	if (anim() && anim.getLayer() == layer)
-		this->_displayAnim(anim.getAnim());
+		this->_displayAnim(canvas, anim.getAnim());
 }
 
 void SpiceBloom::damage(unsigned, DamageType)
